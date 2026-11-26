@@ -1,9 +1,7 @@
 // sample test problem
 
-use std::fs;
-
 pub fn prob00_1() -> anyhow::Result<usize> {
-    let content = fs::read_to_string("input/prob00.txt")?;
+    let content = include_str!("input/prob00.txt");
 
     let count = content
         .lines()
@@ -15,7 +13,7 @@ pub fn prob00_1() -> anyhow::Result<usize> {
 }
 
 pub fn prob00_2() -> anyhow::Result<usize> {
-    let content = fs::read_to_string("input/prob00.txt")?;
+    let content = include_str!("input/prob00.txt");
 
     let count = content
         .lines()
