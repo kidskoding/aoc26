@@ -1,3 +1,3 @@
 # aoc26
 
-advent of code 2026 via rust 🦀 !!
+advent of code 2026 via c++ ⚙️ !!
