@@ -4,5 +4,9 @@
 # xmake
 .xmake/
 build/
+target/
 compile_commands.json
 .cache/
+
+# puzzle inputs are personal; only samples are committed
+input/*.txt
