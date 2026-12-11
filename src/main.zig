@@ -14,5 +14,8 @@ pub fn main(init: std.process.Init) !void {
     try out.print("problem 1 part 1: {d}\n", .{try prob01.part1(init.io, init.gpa)});
     try out.print("problem 1 part 2: {d}\n\n", .{try prob01.part2(init.io, init.gpa)});
 
+    try out.print("problem 2 part 1: {d}\n", .{try prob02.part1(init.io, init.gpa)});
+    try out.print("problem 2 part 2: {d}\n\n", .{try prob02.part2(init.io, init.gpa)});
+
     try out.flush();
 }
