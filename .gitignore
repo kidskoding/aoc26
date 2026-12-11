@@ -1,0 +1,16 @@
+/.zig-cache
+/zig-out
+
+# puzzle inputs are personal; only samples are committed
+input/*.txt
+
+# Devenv
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+
+# direnv
+.direnv
+
+# pre-commit
+.pre-commit-config.yaml
