@@ -1,7 +1,7 @@
 /.zig-cache
 /zig-out
 
-# puzzle inputs are personal; only samples are committed
+# only sample inputs shown in the problem are committed. my actual puzzle input will not be shown!
 input/*.txt
 
 # Devenv
